@@ -10,16 +10,32 @@ Informatics graduate from **Telkom University** (GPA 3.94), previously a Practic
 
 #### Stack
 
-- **Languages:** PHP, TypeScript, JavaScript, Python, Go, C++
-- **Frontend:** React, Next.js, Astro, Tailwind CSS
-- **Backend:** Laravel, CodeIgniter, REST APIs
-- **Database:** SQL Server, PostgreSQL, MySQL
+![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=E4E4E7)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=E4E4E7)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=E4E4E7)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=E4E4E7)
+![Go](https://img.shields.io/badge/Go-18181B?style=flat-square&logo=go&logoColor=E4E4E7)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=E4E4E7)
+
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=E4E4E7)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=E4E4E7)
+![Astro](https://img.shields.io/badge/Astro-18181B?style=flat-square&logo=astro&logoColor=E4E4E7)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=E4E4E7)
+![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=E4E4E7)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-18181B?style=flat-square&logo=codeigniter&logoColor=E4E4E7)
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-18181B?style=flat-square&logo=microsoftsqlserver&logoColor=E4E4E7)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=E4E4E7)
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=E4E4E7)
 
 ---
 
 #### Connect
 
-[Portfolio](https://dhnstr-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dhnstr/) · [Instagram](https://www.instagram.com/dhanustrd_/) · [Email](mailto:satriodhanu12@gmail.com)
+<a href="https://dhnstr-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=E4E4E7" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/dhnstr/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=E4E4E7" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/dhanustrd_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=E4E4E7" alt="Instagram" /></a>
+<a href="mailto:satriodhanu12@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=E4E4E7" alt="Email" /></a>
 
 ---
 
