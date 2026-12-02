@@ -6,7 +6,7 @@
 
 <br />
 
-Full-stack web developer based in Indonesia, currently building and maintaining internal enterprise systems at **PT. Fajar Mas Murni**. Informatics graduate from **Telkom University** (GPA 3.94) and former Practicum Assistant & Assistant Lecturer for *Operating Systems* and *Discrete Mathematics*.
+Full-stack web developer based in Indonesia. Focused on clean, maintainable code, solid database design, and shipping reliable software for real-world problems.
 
 ---
 
@@ -14,7 +14,7 @@ Full-stack web developer based in Indonesia, currently building and maintaining 
 
 - **[Developer Portfolio](https://dhnstr-portfolio.vercel.app)** — Personal site showcasing engineering projects, interactive doodle physics, and dual-theme architecture (`React`, `Tailwind CSS`, `Motion`)
 - **[L'Aura Bistro and Garden](https://restaurant-astro-nine.vercel.app)** — Editorial restaurant landing page & digital menu showcase (`Astro`, `TypeScript`, `Tailwind CSS`)
-- **Enterprise Web Systems @ PT. Fajar Mas Murni** — Marketing analytics & budgeting dashboard, leads/prospect pipelines, IT helpdesk ticketing, and WhatsApp NPS automation (`CodeIgniter`, `Next.js`, `PHP`, `SQL Server`, `PostgreSQL`)
+- **Enterprise Web Systems** — Marketing analytics & budgeting dashboard, leads/prospect pipelines, IT helpdesk ticketing, and WhatsApp NPS automation (`CodeIgniter`, `Next.js`, `PHP`, `SQL Server`, `PostgreSQL`)
 
 ---
 

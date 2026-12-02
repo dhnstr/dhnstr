@@ -106,9 +106,9 @@
 
   <!-- Bottom-left Metadata -->
   <text x="36" y="196" class="mono" font-size="11.5" fill="#827e76">
-    <tspan fill="#d6d2c9">PT. Fajar Mas Murni</tspan>
+    <tspan fill="#d6d2c9">Full-Stack Engineering</tspan>
     <tspan dx="8" fill="#3f4451">·</tspan>
-    <tspan dx="8">Telkom University (3.94)</tspan>
+    <tspan dx="8">Web &amp; Database</tspan>
   </text>
 
   <!-- Right-side Minimalist Floating Code Card -->
