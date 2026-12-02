@@ -19,6 +19,7 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.SNK_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f4f1ea&color_dots=#16181d,#3b2314,#7a3d14,#c25914,#ff7a1a
       - name: push to output branch
