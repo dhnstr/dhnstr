@@ -14,7 +14,7 @@ Full-stack web developer based in Indonesia. Focused on clean, maintainable code
 
 - **[Developer Portfolio](https://dhnstr-portfolio.vercel.app)** — Personal site showcasing engineering projects, interactive doodle physics, and dual-theme architecture (`React`, `Tailwind CSS`, `Motion`)
 - **[L'Aura Bistro and Garden](https://restaurant-astro-nine.vercel.app)** — Editorial restaurant landing page & digital menu showcase (`Astro`, `TypeScript`, `Tailwind CSS`)
-- **Enterprise Web Systems** — Marketing analytics & budgeting dashboard, leads/prospect pipelines, IT helpdesk ticketing, and WhatsApp NPS automation (`CodeIgniter`, `Next.js`, `PHP`, `SQL Server`, `PostgreSQL`)
+- **Enterprise Web Systems** — WhatsApp CRM & CSAT/NPS automation, B2B digital product catalog, marketing analytics dashboard, event management, and IT helpdesk ticketing (`Next.js`, `Go`, `CodeIgniter`, `Node.js`, `SQL Server`, `PostgreSQL`)
 
 ---
 

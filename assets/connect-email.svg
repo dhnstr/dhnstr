@@ -19,6 +19,6 @@
   <text x="58" y="29" class="sans" font-size="13" font-weight="600" fill="#f4f1ea">Email</text>
   <text x="58" y="45" class="mono" font-size="10.5" fill="#827e76">satriodhanu12</text>
   <g class="arrow">
-    <path d="M174 23h6v6M180 23l-7 7" stroke="#ff7a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M174 23h6v6M180 23l-7 7" stroke="#93c5fd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 </svg>
